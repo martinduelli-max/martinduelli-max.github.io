@@ -6,14 +6,12 @@
     "alcanceAgarre": 0.05,
     "vuelveALosSegundos": 4,
     "pistaALosSegundos": 20,
-    "siguienteNivelSolo": 14,
-    "reinicioPorInactividad": 60,
-    "duracionMaxima": 270
+    "reinicioPorInactividad": 0
   },
   "textos": {
     "titulo": "ASTILLERO ESPACIAL",
-    "bajada": "Armá máquinas que viajaron al espacio",
-    "elegir": "Elegí con el dedo: NAVES o ROBOTS",
+    "bajada": "Construí máquinas que viajaron al espacio",
+    "elegir": "Agarrá un modelo o tocá su botón: NAVES o ROBOTS",
     "naves": "NAVES",
     "robots": "ROBOTS",
     "empezar": "EMPEZAR",
@@ -21,22 +19,37 @@
     "reiniciar": "JUGAR DE NUEVO",
     "otroStand": "OTRO STAND  ▶",
     "finTitulo": "¡MISIÓN CUMPLIDA!",
-    "finBajada": { "naves": "Armaste un satélite, un cohete y una nave", "robots": "Armaste un helicóptero, un rover y un humanoide" },
-    "tiempoTitulo": "¡BUEN TRABAJO!",
-    "tiempoBajada": "Se terminó el tiempo del taller",
-    "girar": "Girá la pieza hasta que coincida",
-    "soltar": "¡Ahí va! Soltala",
-    "acercar": "Llevala a la silueta que brilla",
+    "finBajada": {
+      "naves": "Construiste un satélite, un cohete y una nave tripulada",
+      "robots": "Construiste un helicóptero, un rover y un robot humanoide"
+    },
+    "girar": "Girá la pieza hasta que coincida con la silueta",
+    "soltar": "En posición: soltala",
+    "acercar": "Llevala hasta la silueta que brilla",
     "agarrar": "Agarrá una pieza con el gesto de pinza",
-    "noEncaja": "Ahí no encaja. Buscá la silueta que brilla",
-    "primero": "Primero colocá: "
+    "noEncaja": "Esa pieza no corresponde a ese lugar",
+    "primero": "Primero hay que colocar: ",
+    "inicio": "◀  VOLVER AL INICIO",
+    "completo": "¡Completo!"
   },
   "tutorial": {
     "portada": "tutorial/tutorial-pinch.png",
     "pasos": [
-      { "imagen": "tutorial/paso-1-agarrar.png", "titulo": "Agarrá", "texto": "Juntá pulgar e índice sobre la pieza" },
-      { "imagen": "tutorial/paso-2-llevar.png", "titulo": "Llevá", "texto": "Acercala a la silueta que brilla" },
-      { "imagen": "tutorial/paso-3-soltar.png", "titulo": "Soltá", "texto": "Abrí los dedos: encaja sola" }
+      {
+        "imagen": "tutorial/paso-1-agarrar.png",
+        "titulo": "Agarrá",
+        "texto": "Juntá pulgar e índice sobre la pieza"
+      },
+      {
+        "imagen": "tutorial/paso-2-llevar.png",
+        "titulo": "Llevá",
+        "texto": "Acercala a la silueta que brilla"
+      },
+      {
+        "imagen": "tutorial/paso-3-soltar.png",
+        "titulo": "Soltá",
+        "texto": "Abrí los dedos: la pieza encaja sola"
+      }
     ]
   },
   "creditos": [
@@ -44,6 +57,7 @@
     "Ariane 5: basado en «Ariane 5 model» de Yanis (notbadworks), CC BY 4.0. Modificado.",
     "Orion, Ingenuity, Perseverance y Robonaut 2: NASA 3D Resources. Modificados. La NASA no avala este producto.",
     "Luna, Marte, Júpiter y Vía Láctea: Solar System Scope, CC BY 4.0. Reducidas.",
+    "Sonido del despegue: NASA, transbordador Discovery, misión STS-131.",
     "Tierra: NASA Blue Marble.",
     "Programa: three.js, licencia MIT."
   ],
@@ -51,22 +65,24 @@
     "peso": {
       "nombre": "Tu peso",
       "titulo": "TU PESO EN OTROS MUNDOS",
-      "bajada": "La misma pelota cae distinto en cada mundo",
+      "bajada": "La misma pelota cae con distinta aceleración en cada mundo",
       "pesoInicial": 50,
-      "dato": "Tu cuerpo es siempre el mismo. Lo que cambia es la fuerza con que te atrae cada mundo: por eso cambia lo que marca la balanza.",
+      "dato": "Tu masa es la misma en todos lados. El peso es la fuerza con que te atrae cada mundo y se mide en newtons (N). Una balanza hecha para la Tierra pasa esa fuerza a kilos: por eso en otro mundo marcaría otro número.",
       "textos": {
         "agarrar": "Agarrá la pelota",
         "llevar": "Llevala arriba de un mundo",
-        "soltar": "¡Soltala!",
+        "soltar": "Ahora soltala",
         "masAlto": "Soltala desde más arriba",
         "arribaDeUnMundo": "Soltala arriba de un mundo",
         "carrera": "¿Cuál llega primero? Tocá SOLTAR TODAS",
         "soltarTodas": "SOLTAR TODAS",
         "otra": "OTRA CARRERA",
-        "cayendo": "¡Mirá cuál llega primero!",
-        "completo": "¡Ganó Júpiter! Tiene la gravedad más fuerte",
-        "tuPeso": "TU PESO EN LA TIERRA",
-        "sinProbar": "Probá la pelota"
+        "cayendo": "Mirá cuál llega primero",
+        "completo": "Primero llegó la de Júpiter, donde la gravedad es mayor",
+        "sinProbar": "Todavía sin probar",
+        "portada": "Agarrá la pelota o tocá EMPEZAR",
+        "tuMasa": "TU MASA",
+        "balanza": "una balanza marcaría"
       },
       "tutorial": [
         {
@@ -90,51 +106,48 @@
           "nombre": "Luna",
           "g": 1.62,
           "textura": "luna",
-          "dato": "Todo pesa unas seis veces menos que en la Tierra. Por eso los astronautas avanzaban a los saltitos."
+          "dato": "La gravedad es unas seis veces menor que en la Tierra. Por eso los astronautas de las misiones Apolo se desplazaban a saltos."
         },
         {
           "nombre": "Marte",
           "g": 3.71,
           "textura": "marte",
-          "dato": "Pesás poco más de un tercio que en la Tierra. Un salto te llevaría casi tres veces más alto."
+          "dato": "La gravedad es el 38 % de la terrestre. Con el mismo impulso, un salto alcanzaría más del doble de altura."
         },
         {
           "nombre": "Tierra",
           "g": 9.81,
           "textura": "tierra",
-          "dato": "Es la gravedad a la que está acostumbrado tu cuerpo."
+          "dato": "La aceleración de la gravedad es de 9,81 m/s²: en cada segundo de caída, la velocidad aumenta casi 10 metros por segundo."
         },
         {
           "nombre": "Júpiter",
           "g": 24.79,
           "textura": "jupiter",
-          "dato": "Pesás dos veces y media más. No tiene suelo firme: es la gravedad en lo alto de sus nubes."
+          "dato": "La gravedad es dos veces y media la terrestre. Júpiter no tiene superficie sólida: el valor corresponde a la parte alta de sus nubes."
         }
       ]
     },
     "orbita": {
       "nombre": "En órbita",
       "titulo": "PONÉ UN SATÉLITE EN ÓRBITA",
-      "bajada": "Estirá, soltá y dejá que la gravedad haga el resto",
+      "bajada": "Vos elegís la velocidad; la gravedad curva la trayectoria",
       "textos": {
+        "portada": "Agarrá el satélite o tocá EMPEZAR",
         "agarrar": "Agarrá la nave y estirala hacia la izquierda",
+        "agarrarPunto": "Agarrá la nave y llevala hasta el círculo verde",
         "estirar": "Estirá hacia atrás, como una gomera",
-        "volando": "¡Allá va!",
-        "ahora": "¡Ahora! Soltala",
-        "masFuerza": "Estirá más",
-        "menosFuerza": "Estirá menos",
+        "estirarPunto": "Estirá hasta el círculo verde",
+        "hastaAca": "HASTA ACÁ",
+        "volando": "La gravedad curva su trayectoria",
+        "ahora": "Velocidad justa: soltala",
+        "masFuerza": "Falta velocidad: estirá más",
+        "menosFuerza": "Sobra velocidad: estirá menos",
         "alCostado": "Apuntá hacia el costado",
-        "otroLado": "Lanzala hacia el otro lado",
-        "buscaAnillo": "Seguí el anillo verde",
-        "cayo": "Se cayó: le faltó velocidad de costado",
-        "lejos": "Se alejó demasiado. Estirá un poco menos",
-        "escapo": "¡Se escapó! Estirá menos",
-        "noEscapo": "Sigue atrapada. Estirá más",
-        "noAnillo": "Está en órbita, pero no sigue a la Argentina",
-        "comoTitulo": "¿Cómo funciona?",
-        "como": "Un satélite está cayendo todo el tiempo. Va tan rápido de costado que nunca llega al suelo.",
-        "finTitulo": "¡MISIÓN CUMPLIDA!",
-        "finBajada": "Ya sabés lo que hace falta para llegar al espacio"
+        "sentido": "Estirá hacia la izquierda, hasta el círculo",
+        "cayo": "Cayó: le faltó velocidad horizontal",
+        "lejos": "Se alejó demasiado: estirá un poco menos",
+        "escapo": "Superó la velocidad de escape: estirá menos"
       },
       "tutorial": [
         {
@@ -150,42 +163,50 @@
         {
           "imagen": "tutorial/paso-3-soltar.png",
           "titulo": "Soltá",
-          "texto": "Cuando el camino se ponga verde"
+          "texto": "Cuando la trayectoria se ponga verde"
         }
       ],
       "misiones": [
         {
           "id": "saocom",
-          "titulo": "DAR LA VUELTA",
-          "bajada": "Que el SAOCOM gire sin caerse",
+          "titulo": "EN ÓRBITA",
+          "bajada": "Lográ que el SAOCOM dé una vuelta completa sin caer",
           "nave": "saocom",
           "meta": "orbita",
-          "kmsCircular": 7.5,
+          "kms": 7.5,
           "tironDemo": 0.13,
           "logro": "¡Está en órbita!",
-          "dato": "Los SAOCOM son satélites argentinos con radar. Pasan a unos 620 km de altura y miden la humedad del suelo, aun de noche o con nubes."
+          "queTitulo": "¿Por qué no se cae?",
+          "que": "La gravedad lo atrae todo el tiempo, pero avanza tan rápido que, mientras cae, la superficie de la Tierra se curva debajo. Eso es estar en órbita.",
+          "dato": "Los SAOCOM son satélites argentinos con radar. Orbitan a unos 620 km de altura y miden la humedad del suelo, incluso de noche o con nubes."
         },
         {
           "id": "arsat",
-          "titulo": "QUIETO SOBRE ARGENTINA",
-          "bajada": "Poné al ARSAT-1 en el anillo verde",
+          "titulo": "FIJO SOBRE LA ARGENTINA",
+          "bajada": "Poné el ARSAT-1 a girar a la par de la Tierra",
           "nave": "arsat",
           "meta": "anillo",
-          "kmsCircular": 3.07,
-          "tironDemo": 0.14,
-          "logro": "¡Gira junto con la Tierra!",
-          "dato": "A unos 36.000 km, el ARSAT-1 tarda lo mismo que la Tierra en dar una vuelta. Desde el suelo parece quieto: la antena de tu casa no tiene que moverse."
+          "kms": 3.07,
+          "logro": "¡Gira a la par de la Tierra!",
+          "corto": "Le faltó velocidad: estirá hasta el círculo",
+          "largo": "Tuvo demasiada velocidad: estirá hasta el círculo",
+          "queTitulo": "¿Qué hay que lograr?",
+          "que": "Las flechas muestran hacia dónde gira la Tierra. El satélite tiene que girar en el mismo sentido y al mismo ritmo. Estiralo hasta el círculo verde y soltalo.",
+          "dato": "A 35.786 km sobre el ecuador, un satélite tarda lo mismo que la Tierra en dar una vuelta: 23 horas y 56 minutos. Visto desde el suelo parece inmóvil, y por eso las antenas no tienen que seguirlo."
         },
         {
           "id": "orion",
           "titulo": "RUMBO A LA LUNA",
-          "bajada": "Dale a Orion velocidad para alejarse",
+          "bajada": "Dale a Orion la velocidad para llegar a la Luna",
           "nave": "orion",
-          "meta": "escapa",
-          "kmsCircular": 7.7,
-          "tironDemo": 0.22,
-          "logro": "¡Orion se aleja de la Tierra!",
-          "dato": "Para irse lejos hace falta mucha velocidad: unos 11 km por segundo. A esa velocidad, irías de Paraná a Santa Fe en menos de tres segundos."
+          "meta": "luna",
+          "kms": 10.8,
+          "logro": "¡Orion llegó a la Luna!",
+          "corto": "No llegó: le faltó velocidad. Estirá hasta el círculo",
+          "largo": "Pasó de largo: estirá solo hasta el círculo",
+          "queTitulo": "¿Qué hay que lograr?",
+          "que": "Orion gira alrededor de la Tierra. Si acelera lo suficiente, su órbita se estira hasta la Luna. Estirá la nave hasta el círculo verde: la trayectoria va a llegar sola.",
+          "dato": "Cerca de la Tierra, una nave se mantiene en órbita a unos 7,8 km/s. Para llegar a la Luna, a 384.400 km, necesita alcanzar unos 10,8 km/s. El viaje dura varios días. Acá las distancias no están a escala."
         }
       ]
     }
@@ -196,78 +217,382 @@
       "serie": "naves",
       "titulo": "ARSAT-1",
       "bajada": "Satélite argentino de comunicaciones",
-      "dato": "Se construyó en Bariloche y despegó el 16 de octubre de 2014. Con los paneles abiertos mide 16,4 metros.",
+      "dato": "Lo construyó INVAP en Bariloche y despegó el 16 de octubre de 2014. Con los paneles desplegados mide 16,4 metros. Lleva televisión, internet y telefonía a todo el país.",
       "toleranciaAngulo": 180,
       "giro": 25,
       "final": "girar",
       "base": "arsat_cuerpo",
       "piezas": [
-        { "id": "panel_d", "tipo": "panel", "nombre": "Panel solar", "modelo": "arsat_panel", "pos": [0.222, 0, 0], "rot": [0, 0, 0], "eje": [1, 0, 0], "inicio": [0, 0, 0], "dato": "Convierte la luz del Sol en electricidad." },
-        { "id": "panel_i", "tipo": "panel", "nombre": "Panel solar", "modelo": "arsat_panel", "pos": [-0.222, 0, 0], "rot": [0, 180, 0], "eje": [1, 0, 0], "inicio": [0, 180, 0], "dato": "Convierte la luz del Sol en electricidad." },
-        { "id": "antena", "tipo": "antena", "nombre": "Antena principal", "modelo": "arsat_antena", "pos": [0, -0.0646, 0.1126], "rot": [0, 0, 0], "eje": [0, 0, 1], "inicio": [50, 0, 0], "dato": "Apunta a la Tierra: recibe señales y las devuelve. Así llegan la tele e internet." },
-        { "id": "antena_chica", "tipo": "antena_chica", "nombre": "Antena secundaria", "modelo": "arsat_antena_chica", "pos": [0, 0.1235, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [50, 0, 0], "dato": "También mira siempre hacia la Tierra." },
-        { "id": "motor", "tipo": "motor", "nombre": "Motor", "modelo": "arsat_motor", "pos": [0, -0.139, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "dato": "Lo ayuda a llegar a su órbita, a unos 36.000 km de altura." }
+        {
+          "id": "panel_d",
+          "tipo": "panel",
+          "nombre": "Panel solar",
+          "modelo": "arsat_panel",
+          "pos": [0.222, 0, 0],
+          "rot": [0, 0, 0],
+          "eje": [1, 0, 0],
+          "inicio": [0, 0, 0],
+          "dato": "Convierte la luz del Sol en energía eléctrica para todos los equipos del satélite.",
+          "casa": [-0.226, -0.178, 0.175]
+        },
+        {
+          "id": "panel_i",
+          "tipo": "panel",
+          "nombre": "Panel solar",
+          "modelo": "arsat_panel",
+          "pos": [-0.222, 0, 0],
+          "rot": [0, 180, 0],
+          "eje": [1, 0, 0],
+          "inicio": [0, 180, 0],
+          "dato": "Convierte la luz del Sol en energía eléctrica para todos los equipos del satélite.",
+          "casa": [-0.028, 0.279, 0.13]
+        },
+        {
+          "id": "antena",
+          "tipo": "antena",
+          "nombre": "Antena principal",
+          "modelo": "arsat_antena",
+          "pos": [0, -0.0646, 0.1126],
+          "rot": [0, 0, 0],
+          "eje": [0, 0, 1],
+          "inicio": [50, 0, 0],
+          "dato": "Recibe las señales que llegan desde la Tierra. El satélite las amplifica y las retransmite hacia una región mucho más amplia.",
+          "casa": [0, -0.215, 0.125]
+        },
+        {
+          "id": "antena_chica",
+          "tipo": "antena_chica",
+          "nombre": "Antena secundaria",
+          "modelo": "arsat_antena_chica",
+          "pos": [0, 0.1235, 0],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [50, 0, 0],
+          "dato": "El satélite mantiene siempre la misma cara hacia la Tierra. Así, sus antenas no pierden el contacto con las estaciones terrestres.",
+          "casa": [0.15, -0.036, 0.161]
+        },
+        {
+          "id": "motor",
+          "tipo": "motor",
+          "nombre": "Motor principal",
+          "modelo": "arsat_motor",
+          "pos": [0, -0.139, 0],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, 0],
+          "dato": "Con varios encendidos llevó al satélite desde la órbita donde lo dejó el cohete hasta la órbita geoestacionaria, a 35.786 km de altura.",
+          "casa": [0.129, -0.22, 0.144]
+        }
       ]
     },
     {
       "id": "ariane5",
       "serie": "naves",
       "titulo": "ARIANE 5",
-      "bajada": "El cohete que llevó al ARSAT-1",
-      "dato": "Despegó de Kourou, en la Guayana Francesa, con dos satélites a bordo. Uno era el ARSAT-1.",
+      "bajada": "El cohete que puso en el espacio al ARSAT-1",
+      "dato": "Despegó desde Kourou, en la Guayana Francesa, con dos satélites a bordo: el ARSAT-1 y el Intelsat 30.",
       "toleranciaAngulo": 60,
       "giro": 0,
       "final": "despegar",
       "base": "ariane_etapa",
       "piezas": [
-        { "id": "prop_d", "tipo": "propulsor", "nombre": "Propulsor", "modelo": "ariane_propulsor_d", "pos": [0.0594, -0.0152, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, -25], "dato": "Los dos propulsores dan casi todo el empuje del despegue." },
-        { "id": "prop_i", "tipo": "propulsor", "nombre": "Propulsor", "modelo": "ariane_propulsor_i", "pos": [-0.0594, -0.0152, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 25], "dato": "Los dos propulsores dan casi todo el empuje del despegue." },
-        { "id": "vulcain", "tipo": "motor", "nombre": "Motor principal", "modelo": "ariane_motor", "pos": [0, -0.1485, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "dato": "Se llama Vulcain. Se enciende unos segundos antes que los propulsores." },
-        { "id": "superior", "tipo": "superior", "nombre": "Etapa superior", "modelo": "ariane_superior", "pos": [0, 0.1617, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "dato": "Tiene su propio motor y da el último empujón, ya en el espacio." },
-        { "id": "satelite", "tipo": "satelite", "nombre": "ARSAT-1 plegado", "modelo": "arsat_plegado", "pos": [0, 0.2245, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "requiere": ["superior"], "dato": "Viaja con los paneles plegados para entrar en la punta del cohete." },
-        { "id": "cofia", "tipo": "cofia", "nombre": "Cofia", "modelo": "ariane_cofia", "pos": [0, 0.2904, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 30], "requiere": ["satelite"], "dato": "Protege a los satélites del aire durante la subida. Después se abre y cae." }
+        {
+          "id": "prop_d",
+          "tipo": "propulsor",
+          "nombre": "Propulsor sólido",
+          "modelo": "ariane_propulsor_d",
+          "pos": [0.0594, -0.0152, 0],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, -25],
+          "dato": "Usa combustible sólido. Entre los dos aportan más del 90 % del empuje del despegue y se separan unos dos minutos después.",
+          "casa": [0.181, 0.086, 0.154]
+        },
+        {
+          "id": "prop_i",
+          "tipo": "propulsor",
+          "nombre": "Propulsor sólido",
+          "modelo": "ariane_propulsor_i",
+          "pos": [-0.0594, -0.0152, 0],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, 25],
+          "dato": "Usa combustible sólido. Entre los dos aportan más del 90 % del empuje del despegue y se separan unos dos minutos después.",
+          "casa": [0.337, 0.029, 0.236]
+        },
+        {
+          "id": "vulcain",
+          "tipo": "motor",
+          "nombre": "Motor principal",
+          "modelo": "ariane_motor",
+          "pos": [0, -0.1485, 0],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, 0],
+          "dato": "Se llama Vulcain 2 y quema hidrógeno y oxígeno líquidos. Se enciende unos 7 segundos antes que los propulsores, para comprobar que funciona bien.",
+          "casa": [0.003, -0.217, 0.13]
+        },
+        {
+          "id": "superior",
+          "tipo": "superior",
+          "nombre": "Etapa superior",
+          "modelo": "ariane_superior",
+          "pos": [0, 0.1617, 0],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, 0],
+          "dato": "Tiene su propio motor. Se enciende cuando se separa la etapa principal y les da a los satélites la velocidad que falta.",
+          "casa": [-0.086, -0.214, 0.136]
+        },
+        {
+          "id": "satelite",
+          "tipo": "satelite",
+          "nombre": "ARSAT-1 plegado",
+          "modelo": "arsat_plegado",
+          "pos": [0, 0.2245, 0],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, 0],
+          "requiere": [
+            "superior"
+          ],
+          "dato": "Viaja con los paneles solares y la antena plegados para caber dentro de la cofia. Los despliega en el espacio.",
+          "casa": [-0.065, 0.279, 0.133]
+        },
+        {
+          "id": "cofia",
+          "tipo": "cofia",
+          "nombre": "Cofia",
+          "modelo": "ariane_cofia",
+          "pos": [0, 0.2904, 0],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, 30],
+          "requiere": [
+            "satelite"
+          ],
+          "dato": "Protege a los satélites del calor y la presión que produce el aire durante el ascenso. Se desprende cuando la atmósfera ya es muy tenue.",
+          "casa": [-0.174, 0.077, 0.154]
+        }
       ]
     },
     {
       "id": "orion",
       "serie": "naves",
       "titulo": "NAVE ORION",
-      "bajada": "La nave que volvió a llevar personas a la Luna",
+      "bajada": "La nave que volvió a llevar astronautas alrededor de la Luna",
       "dato": "En abril de 2026, en la misión Artemis II, cuatro astronautas dieron la vuelta a la Luna. En el mismo cohete viajó ATENEA, un pequeño satélite argentino.",
       "toleranciaAngulo": 35,
       "giro": 0,
       "final": "luna",
       "base": "orion_servicio",
       "piezas": [
-        { "id": "ala_1", "tipo": "ala", "nombre": "Ala solar", "modelo": "orion_ala", "pos": [0.152, -0.03, -0.152], "rot": [0, 45, 0], "eje": [1, 0, 0], "inicio": [0, 0, 90], "dato": "Orion tiene cuatro alas solares en forma de X." },
-        { "id": "ala_2", "tipo": "ala", "nombre": "Ala solar", "modelo": "orion_ala", "pos": [-0.152, -0.03, -0.152], "rot": [0, 135, 0], "eje": [1, 0, 0], "inicio": [0, 0, 90], "dato": "Orion tiene cuatro alas solares en forma de X." },
-        { "id": "ala_3", "tipo": "ala", "nombre": "Ala solar", "modelo": "orion_ala", "pos": [-0.152, -0.03, 0.152], "rot": [0, 225, 0], "eje": [1, 0, 0], "inicio": [0, 0, 90], "dato": "Orion tiene cuatro alas solares en forma de X." },
-        { "id": "ala_4", "tipo": "ala", "nombre": "Ala solar", "modelo": "orion_ala", "pos": [0.152, -0.03, 0.152], "rot": [0, 315, 0], "eje": [1, 0, 0], "inicio": [0, 0, 90], "dato": "Orion tiene cuatro alas solares en forma de X." },
-        { "id": "motor", "tipo": "motor", "nombre": "Motor principal", "modelo": "orion_motor", "pos": [0, -0.093, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 50], "dato": "Sirve para cambiar el rumbo de la nave." },
-        { "id": "escudo", "tipo": "escudo", "nombre": "Escudo térmico", "modelo": "orion_escudo", "pos": [0, 0.0705, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, -50], "dato": "Protege a la cápsula del calor al volver a la Tierra." },
-        { "id": "capsula", "tipo": "capsula", "nombre": "Cápsula", "modelo": "orion_capsula", "pos": [0, 0.1258, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 50], "requiere": ["escudo"], "dato": "Acá viajan cuatro astronautas. Es la única parte que vuelve a la Tierra." },
-        { "id": "tapa", "tipo": "tapa", "nombre": "Tapa superior", "modelo": "orion_tapa", "pos": [0, 0.1592, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, -40], "requiere": ["capsula"], "dato": "Debajo están guardados los paracaídas del regreso." }
+        {
+          "id": "ala_1",
+          "tipo": "ala",
+          "nombre": "Ala solar",
+          "modelo": "orion_ala",
+          "pos": [0.152, -0.03, -0.152],
+          "rot": [0, 45, 0],
+          "eje": [1, 0, 0],
+          "inicio": [0, 0, 90],
+          "dato": "Orion tiene cuatro alas solares dispuestas en X. Juntas generan unos 11 kilovatios de potencia eléctrica.",
+          "casa": [-0.399, 0.061, 0.275]
+        },
+        {
+          "id": "ala_2",
+          "tipo": "ala",
+          "nombre": "Ala solar",
+          "modelo": "orion_ala",
+          "pos": [-0.152, -0.03, -0.152],
+          "rot": [0, 135, 0],
+          "eje": [1, 0, 0],
+          "inicio": [0, 0, 90],
+          "dato": "Orion tiene cuatro alas solares dispuestas en X. Juntas generan unos 11 kilovatios de potencia eléctrica.",
+          "casa": [-0.329, 0.061, 0.224]
+        },
+        {
+          "id": "ala_3",
+          "tipo": "ala",
+          "nombre": "Ala solar",
+          "modelo": "orion_ala",
+          "pos": [-0.152, -0.03, 0.152],
+          "rot": [0, 225, 0],
+          "eje": [1, 0, 0],
+          "inicio": [0, 0, 90],
+          "dato": "Orion tiene cuatro alas solares dispuestas en X. Juntas generan unos 11 kilovatios de potencia eléctrica.",
+          "casa": [0.399, 0.088, 0.275]
+        },
+        {
+          "id": "ala_4",
+          "tipo": "ala",
+          "nombre": "Ala solar",
+          "modelo": "orion_ala",
+          "pos": [0.152, -0.03, 0.152],
+          "rot": [0, 315, 0],
+          "eje": [1, 0, 0],
+          "inicio": [0, 0, 90],
+          "dato": "Orion tiene cuatro alas solares dispuestas en X. Juntas generan unos 11 kilovatios de potencia eléctrica.",
+          "casa": [0.329, 0.088, 0.224]
+        },
+        {
+          "id": "motor",
+          "tipo": "motor",
+          "nombre": "Motor principal",
+          "modelo": "orion_motor",
+          "pos": [0, -0.093, 0],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, 50],
+          "dato": "Se enciende para cambiar la velocidad de la nave y, con eso, su trayectoria.",
+          "casa": [-0.02, -0.222, 0.13]
+        },
+        {
+          "id": "escudo",
+          "tipo": "escudo",
+          "nombre": "Escudo térmico",
+          "modelo": "orion_escudo",
+          "pos": [0, 0.0705, 0],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, -50],
+          "dato": "Al regresar de la Luna, la nave entra a la atmósfera a unos 11 km/s. El escudo soporta temperaturas cercanas a los 2.800 °C.",
+          "casa": [0.163, 0.295, 0.154]
+        },
+        {
+          "id": "capsula",
+          "tipo": "capsula",
+          "nombre": "Cápsula",
+          "modelo": "orion_capsula",
+          "pos": [0, 0.1258, 0],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, 50],
+          "requiere": [
+            "escudo"
+          ],
+          "dato": "Es el módulo de la tripulación: allí viajan cuatro astronautas. Es la única parte de la nave que regresa a la Tierra.",
+          "casa": [-0.19, 0.322, 0.152]
+        },
+        {
+          "id": "tapa",
+          "tipo": "tapa",
+          "nombre": "Cubierta de los paracaídas",
+          "modelo": "orion_tapa",
+          "pos": [0, 0.1592, 0],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, -40],
+          "requiere": [
+            "capsula"
+          ],
+          "dato": "Protege los paracaídas durante el reingreso. Se desprende antes de que se abran.",
+          "casa": [0.007, 0.308, 0.13]
+        }
       ]
     },
     {
       "id": "ingenuity",
       "serie": "robots",
       "titulo": "INGENUITY",
-      "bajada": "El primer helicóptero que voló en otro planeta",
-      "dato": "Pesa 1,8 kilos. Iba a hacer cinco vuelos de prueba en Marte y terminó haciendo 72, entre 2021 y 2024.",
+      "bajada": "Hizo el primer vuelo propulsado en otro planeta",
+      "dato": "Tiene una masa de 1,8 kilogramos. Fue diseñado para hacer hasta cinco vuelos de prueba en Marte y completó 72, entre 2021 y 2024.",
       "toleranciaAngulo": 180,
       "giro": 20,
       "final": "volar",
       "suelo": -0.124,
       "base": "heli_cuerpo",
       "piezas": [
-        { "id": "pata_1", "tipo": "pata", "nombre": "Pata", "modelo": "heli_pata", "pos": [0.0857, -0.0651, 0.0871], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "dato": "Son cuatro, livianas y flexibles, para amortiguar el aterrizaje." },
-        { "id": "pata_2", "tipo": "pata", "nombre": "Pata", "modelo": "heli_pata", "pos": [0.0871, -0.0651, -0.0857], "rot": [0, 90, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "dato": "Son cuatro, livianas y flexibles, para amortiguar el aterrizaje." },
-        { "id": "pata_3", "tipo": "pata", "nombre": "Pata", "modelo": "heli_pata", "pos": [-0.0857, -0.0651, -0.0871], "rot": [0, 180, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "dato": "Son cuatro, livianas y flexibles, para amortiguar el aterrizaje." },
-        { "id": "pata_4", "tipo": "pata", "nombre": "Pata", "modelo": "heli_pata", "pos": [-0.0871, -0.0651, 0.0857], "rot": [0, 270, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "dato": "Son cuatro, livianas y flexibles, para amortiguar el aterrizaje." },
-        { "id": "helice_2", "tipo": "helice_2", "nombre": "Hélice de abajo", "modelo": "heli_helice_2", "pos": [0, 0.0174, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "dato": "El aire de Marte es muy fino: las hélices tienen que girar unas 40 vueltas por segundo." },
-        { "id": "helice_1", "tipo": "helice_1", "nombre": "Hélice de arriba", "modelo": "heli_helice_1", "pos": [0, 0.0616, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "requiere": ["helice_2"], "dato": "Gira al revés que la otra. Así el helicóptero no da vueltas sobre sí mismo." },
-        { "id": "panel", "tipo": "panel", "nombre": "Panel solar", "modelo": "heli_panel", "pos": [0, 0.1047, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "requiere": ["helice_1"], "dato": "Carga la batería con la luz del Sol." }
+        {
+          "id": "pata_1",
+          "tipo": "pata",
+          "nombre": "Pata",
+          "modelo": "heli_pata",
+          "pos": [0.0857, -0.0651, 0.0871],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, 0],
+          "dato": "Las cuatro patas son livianas y flexibles: absorben el impacto del aterrizaje.",
+          "casa": [0.065, -0.22, 0.133]
+        },
+        {
+          "id": "pata_2",
+          "tipo": "pata",
+          "nombre": "Pata",
+          "modelo": "heli_pata",
+          "pos": [0.0871, -0.0651, -0.0857],
+          "rot": [0, 90, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, 0],
+          "dato": "Las cuatro patas son livianas y flexibles: absorben el impacto del aterrizaje.",
+          "casa": [-0.171, -0.178, 0.154]
+        },
+        {
+          "id": "pata_3",
+          "tipo": "pata",
+          "nombre": "Pata",
+          "modelo": "heli_pata",
+          "pos": [-0.0857, -0.0651, -0.0871],
+          "rot": [0, 180, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, 0],
+          "dato": "Las cuatro patas son livianas y flexibles: absorben el impacto del aterrizaje.",
+          "casa": [-0.252, 0.084, 0.184]
+        },
+        {
+          "id": "pata_4",
+          "tipo": "pata",
+          "nombre": "Pata",
+          "modelo": "heli_pata",
+          "pos": [-0.0871, -0.0651, 0.0857],
+          "rot": [0, 270, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, 0],
+          "dato": "Las cuatro patas son livianas y flexibles: absorben el impacto del aterrizaje.",
+          "casa": [-0.329, -0.178, 0.224]
+        },
+        {
+          "id": "helice_2",
+          "tipo": "helice_2",
+          "nombre": "Hélice inferior",
+          "modelo": "heli_helice_2",
+          "pos": [0, 0.0174, 0],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, 90],
+          "dato": "La atmósfera de Marte es unas cien veces menos densa que la terrestre. Para sostenerse, las hélices giran a 2.400 vueltas por minuto o más.",
+          "casa": [0.291, -0.067, 0.203]
+        },
+        {
+          "id": "helice_1",
+          "tipo": "helice_1",
+          "nombre": "Hélice superior",
+          "modelo": "heli_helice_1",
+          "pos": [0, 0.0616, 0],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 90, 0],
+          "requiere": [
+            "helice_2"
+          ],
+          "dato": "Gira en sentido contrario a la inferior. Así se compensan los efectos de giro y el helicóptero no rota sobre sí mismo.",
+          "casa": [-0.022, 0.257, 0.131]
+        },
+        {
+          "id": "panel",
+          "tipo": "panel",
+          "nombre": "Panel solar",
+          "modelo": "heli_panel",
+          "pos": [0, 0.1047, 0],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, 0],
+          "requiere": [
+            "helice_1"
+          ],
+          "dato": "Convierte la luz solar en electricidad y recarga las baterías, que alimentan los motores y la calefacción.",
+          "casa": [0, 0.346, 0.13]
+        }
       ]
     },
     {
@@ -275,19 +600,88 @@
       "serie": "robots",
       "titulo": "PERSEVERANCE",
       "bajada": "El rover que explora Marte desde 2021",
-      "dato": "Es del tamaño de un auto y pesa alrededor de una tonelada. Busca señales de vida muy antigua. Llevó a Ingenuity debajo de su panza.",
+      "dato": "Tiene el tamaño de un auto y una masa de 1.025 kilogramos. Busca rastros de vida microbiana antigua y recolecta muestras de roca. Transportó a Ingenuity, plegado, bajo su chasis.",
       "toleranciaAngulo": 60,
       "giro": 35,
       "final": "rodar",
       "suelo": -0.165,
       "base": "rover_cuerpo",
       "piezas": [
-        { "id": "ruedas_d", "tipo": "ruedas_d", "nombre": "Ruedas derechas", "modelo": "rover_ruedas_d", "pos": [-0.1438, -0.0711, 0.0228], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 20], "dato": "Tiene seis ruedas de aluminio. Puede pasar por encima de piedras grandes." },
-        { "id": "ruedas_i", "tipo": "ruedas_i", "nombre": "Ruedas izquierdas", "modelo": "rover_ruedas_i", "pos": [0.1438, -0.0711, 0.0228], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, -20], "dato": "Tiene seis ruedas de aluminio. Puede pasar por encima de piedras grandes." },
-        { "id": "brazo", "tipo": "brazo", "nombre": "Brazo robótico", "modelo": "rover_brazo", "pos": [0.0119, 0.0082, 0.1741], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 30], "dato": "Mide unos dos metros. En la punta lleva un taladro para sacar muestras de roca." },
-        { "id": "mastil", "tipo": "mastil", "nombre": "Mástil con cámaras", "modelo": "rover_mastil", "pos": [-0.0851, 0.08, 0.1177], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 40], "dato": "Es la cabeza del rover. Mira el paisaje y estudia rocas desde lejos con un láser." },
-        { "id": "energia", "tipo": "energia", "nombre": "Fuente de energía", "modelo": "rover_energia", "pos": [0, 0.0147, -0.1654], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, -30], "dato": "Usa el calor del plutonio para hacer electricidad. Así funciona de día, de noche y con polvo." },
-        { "id": "antena", "tipo": "antena", "nombre": "Antena", "modelo": "rover_antena", "pos": [0.0648, 0.0344, -0.0328], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, -30], "dato": "Con ella puede hablar directamente con la Tierra." }
+        {
+          "id": "ruedas_d",
+          "tipo": "ruedas_d",
+          "nombre": "Ruedas derechas",
+          "modelo": "rover_ruedas_d",
+          "pos": [-0.1438, -0.0711, 0.0228],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, -90, 0],
+          "dato": "Las seis ruedas son de aluminio y cada una tiene su motor. La suspensión le permite superar rocas de hasta 40 centímetros.",
+          "casa": [0.381, 0.084, 0.266],
+          "escala": 0.65
+        },
+        {
+          "id": "ruedas_i",
+          "tipo": "ruedas_i",
+          "nombre": "Ruedas izquierdas",
+          "modelo": "rover_ruedas_i",
+          "pos": [0.1438, -0.0711, 0.0228],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 90, 0],
+          "dato": "Las seis ruedas son de aluminio y cada una tiene su motor. La suspensión le permite superar rocas de hasta 40 centímetros.",
+          "casa": [-0.021, 0.279, 0.13],
+          "escala": 0.65
+        },
+        {
+          "id": "brazo",
+          "tipo": "brazo",
+          "nombre": "Brazo robótico",
+          "modelo": "rover_brazo",
+          "pos": [0.0119, 0.0082, 0.1741],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, 30],
+          "dato": "Mide unos dos metros. En el extremo lleva un taladro para extraer muestras de roca e instrumentos para analizarlas.",
+          "casa": [0.213, 0.289, 0.166],
+          "escala": 0.8
+        },
+        {
+          "id": "mastil",
+          "tipo": "mastil",
+          "nombre": "Mástil con cámaras",
+          "modelo": "rover_mastil",
+          "pos": [-0.0851, 0.08, 0.1177],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, 40],
+          "dato": "Lleva las cámaras de navegación y las científicas. También dispara un láser que permite analizar la composición de las rocas a distancia.",
+          "casa": [0.325, -0.23, 0.224]
+        },
+        {
+          "id": "energia",
+          "tipo": "energia",
+          "nombre": "Generador de energía",
+          "modelo": "rover_energia",
+          "pos": [0, 0.0147, -0.1654],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, -30],
+          "dato": "Genera electricidad a partir del calor que libera el plutonio-238 al desintegrarse. No depende de la luz solar: funciona de día, de noche y con polvo en el aire.",
+          "casa": [-0.308, 0.086, 0.213]
+        },
+        {
+          "id": "antena",
+          "tipo": "antena",
+          "nombre": "Antena de alta ganancia",
+          "modelo": "rover_antena",
+          "pos": [0.0648, 0.0344, -0.0328],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, -30],
+          "dato": "Es la antena de alta ganancia: permite la comunicación directa entre el rover y la Tierra.",
+          "casa": [0.08, -0.221, 0.136]
+        }
       ]
     },
     {
@@ -295,20 +689,103 @@
       "serie": "robots",
       "titulo": "ROBONAUT 2",
       "bajada": "El primer robot humanoide que viajó al espacio",
-      "dato": "Llegó a la Estación Espacial en 2011 para probar cómo un robot podía ayudar a los astronautas. Volvió a la Tierra en 2018.",
+      "dato": "Llegó a la Estación Espacial Internacional en 2011, para estudiar cómo un robot podía asistir a la tripulación. Regresó a la Tierra en 2018.",
       "toleranciaAngulo": 35,
       "giro": 0,
       "final": "saludar",
       "hombro": [0.085, 0.012, -0.02],
       "base": "robonaut_torso",
       "piezas": [
-        { "id": "cabeza", "tipo": "cabeza", "nombre": "Cabeza", "modelo": "robonaut_cabeza", "pos": [0, 0.21, 0.0081], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 60], "dato": "Detrás del visor hay cámaras: son sus ojos." },
-        { "id": "cadera", "tipo": "cadera", "nombre": "Cadera", "modelo": "robonaut_cadera", "pos": [-0.0002, 0.0237, -0.0016], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, -50], "dato": "Une el torso con las piernas." },
-        { "id": "brazo_d", "tipo": "brazo_d", "nombre": "Brazo derecho", "modelo": "robonaut_brazo_d", "pos": [-0.1373, 0.1337, 0.0303], "rot": [0, 0, 0], "eje": [1, 0, 0], "inicio": [0, 0, 70], "dato": "Sus manos pueden usar las mismas herramientas que los astronautas." },
-        { "id": "brazo_i", "tipo": "brazo_i", "nombre": "Brazo izquierdo", "modelo": "robonaut_brazo_i", "pos": [0.1372, 0.1337, 0.0304], "rot": [0, 0, 0], "eje": [1, 0, 0], "inicio": [0, 0, -70], "dato": "Sus manos pueden usar las mismas herramientas que los astronautas." },
-        { "id": "pierna_d", "tipo": "pierna_d", "nombre": "Pierna derecha", "modelo": "robonaut_pierna_d", "pos": [-0.0429, -0.1038, 0.0094], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 50], "requiere": ["cadera"], "dato": "No son para caminar: en vez de pies tiene pinzas para agarrarse de la estación." },
-        { "id": "pierna_i", "tipo": "pierna_i", "nombre": "Pierna izquierda", "modelo": "robonaut_pierna_i", "pos": [0.0424, -0.104, 0.0086], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, -50], "requiere": ["cadera"], "dato": "No son para caminar: en vez de pies tiene pinzas para agarrarse de la estación." },
-        { "id": "mochila", "tipo": "mochila", "nombre": "Mochila", "modelo": "robonaut_mochila", "pos": [-0.0005, 0.1248, -0.0498], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 45], "dato": "Guarda parte de su equipo electrónico." }
+        {
+          "id": "cabeza",
+          "tipo": "cabeza",
+          "nombre": "Cabeza",
+          "modelo": "robonaut_cabeza",
+          "pos": [0, 0.21, 0.0081],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, 60],
+          "dato": "Detrás del visor están las cámaras con las que reconoce objetos y calcula distancias.",
+          "casa": [-0.022, 0.324, 0.13]
+        },
+        {
+          "id": "cadera",
+          "tipo": "cadera",
+          "nombre": "Cadera",
+          "modelo": "robonaut_cadera",
+          "pos": [-0.0002, 0.0237, -0.0016],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, -50],
+          "dato": "Une el torso con las piernas, que se enviaron a la estación en 2014.",
+          "casa": [-0.023, -0.222, 0.13]
+        },
+        {
+          "id": "brazo_d",
+          "tipo": "brazo_d",
+          "nombre": "Brazo derecho",
+          "modelo": "robonaut_brazo_d",
+          "pos": [-0.1373, 0.1337, 0.0303],
+          "rot": [0, 0, 0],
+          "eje": [1, 0, 0],
+          "inicio": [0, 0, 70],
+          "dato": "Sus manos están diseñadas para usar las mismas herramientas que la tripulación.",
+          "casa": [0.1, 0, 0.139]
+        },
+        {
+          "id": "brazo_i",
+          "tipo": "brazo_i",
+          "nombre": "Brazo izquierdo",
+          "modelo": "robonaut_brazo_i",
+          "pos": [0.1372, 0.1337, 0.0304],
+          "rot": [0, 0, 0],
+          "eje": [1, 0, 0],
+          "inicio": [0, 0, -70],
+          "dato": "Sus manos están diseñadas para usar las mismas herramientas que la tripulación.",
+          "casa": [-0.1, -0.001, 0.139]
+        },
+        {
+          "id": "pierna_d",
+          "tipo": "pierna_d",
+          "nombre": "Pierna derecha",
+          "modelo": "robonaut_pierna_d",
+          "pos": [-0.0429, -0.1038, 0.0094],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, 50],
+          "requiere": [
+            "cadera"
+          ],
+          "dato": "Sirven para desplazarse dentro de la estación. En lugar de pies tienen pinzas que se sujetan de los pasamanos.",
+          "casa": [0.27, 0.001, 0.194]
+        },
+        {
+          "id": "pierna_i",
+          "tipo": "pierna_i",
+          "nombre": "Pierna izquierda",
+          "modelo": "robonaut_pierna_i",
+          "pos": [0.0424, -0.104, 0.0086],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, -50],
+          "requiere": [
+            "cadera"
+          ],
+          "dato": "Sirven para desplazarse dentro de la estación. En lugar de pies tienen pinzas que se sujetan de los pasamanos.",
+          "casa": [-0.27, 0, 0.193]
+        },
+        {
+          "id": "mochila",
+          "tipo": "mochila",
+          "nombre": "Mochila",
+          "modelo": "robonaut_mochila",
+          "pos": [-0.0005, 0.1248, -0.0498],
+          "rot": [0, 0, 0],
+          "eje": [0, 1, 0],
+          "inicio": [0, 0, 45],
+          "dato": "Aloja el sistema que adapta la energía eléctrica de la estación para alimentar al robot.",
+          "casa": [0.108, 0.323, 0.139]
+        }
       ]
     }
   ]
