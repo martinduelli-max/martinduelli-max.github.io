@@ -63,12 +63,12 @@
       "final": "despegar",
       "base": "ariane_etapa",
       "piezas": [
-        { "id": "prop_d", "tipo": "propulsor", "nombre": "Propulsor", "modelo": "ariane_propulsor", "pos": [0.083, -0.03, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, -25], "dato": "Los dos propulsores dan casi todo el empuje del despegue." },
-        { "id": "prop_i", "tipo": "propulsor", "nombre": "Propulsor", "modelo": "ariane_propulsor", "pos": [-0.083, -0.03, 0], "rot": [0, 180, 0], "eje": [0, 1, 0], "inicio": [0, 0, 25], "dato": "Los dos propulsores dan casi todo el empuje del despegue." },
-        { "id": "vulcain", "tipo": "motor", "nombre": "Motor principal", "modelo": "ariane_motor", "pos": [0, -0.188, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "dato": "Se llama Vulcain. Se enciende unos segundos antes que los propulsores." },
-        { "id": "superior", "tipo": "superior", "nombre": "Etapa superior", "modelo": "ariane_superior", "pos": [0, 0.185, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "dato": "Tiene su propio motor y da el último empujón, ya en el espacio." },
-        { "id": "satelite", "tipo": "satelite", "nombre": "ARSAT-1 plegado", "modelo": "arsat_plegado", "pos": [0, 0.271, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "requiere": ["superior"], "dato": "Viaja con los paneles plegados para entrar en la punta del cohete." },
-        { "id": "cofia", "tipo": "cofia", "nombre": "Cofia", "modelo": "ariane_cofia", "pos": [0, 0.31, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 30], "requiere": ["satelite"], "dato": "Protege a los satélites del aire durante la subida. Después se abre y cae." }
+        { "id": "prop_d", "tipo": "propulsor", "nombre": "Propulsor", "modelo": "ariane_propulsor_d", "pos": [0.0594, -0.0152, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, -25], "dato": "Los dos propulsores dan casi todo el empuje del despegue." },
+        { "id": "prop_i", "tipo": "propulsor", "nombre": "Propulsor", "modelo": "ariane_propulsor_i", "pos": [-0.0594, -0.0152, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 25], "dato": "Los dos propulsores dan casi todo el empuje del despegue." },
+        { "id": "vulcain", "tipo": "motor", "nombre": "Motor principal", "modelo": "ariane_motor", "pos": [0, -0.1485, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "dato": "Se llama Vulcain. Se enciende unos segundos antes que los propulsores." },
+        { "id": "superior", "tipo": "superior", "nombre": "Etapa superior", "modelo": "ariane_superior", "pos": [0, 0.1617, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "dato": "Tiene su propio motor y da el último empujón, ya en el espacio." },
+        { "id": "satelite", "tipo": "satelite", "nombre": "ARSAT-1 plegado", "modelo": "arsat_plegado", "pos": [0, 0.2245, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "requiere": ["superior"], "dato": "Viaja con los paneles plegados para entrar en la punta del cohete." },
+        { "id": "cofia", "tipo": "cofia", "nombre": "Cofia", "modelo": "ariane_cofia", "pos": [0, 0.2904, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 30], "requiere": ["satelite"], "dato": "Protege a los satélites del aire durante la subida. Después se abre y cae." }
       ]
     },
     {
