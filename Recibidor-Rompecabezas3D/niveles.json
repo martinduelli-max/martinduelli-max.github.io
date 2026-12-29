@@ -12,13 +12,16 @@
   },
   "textos": {
     "titulo": "ASTILLERO ESPACIAL",
-    "bajada": "Armá tres máquinas que viajaron al espacio",
+    "bajada": "Armá máquinas que viajaron al espacio",
+    "elegir": "Elegí con el dedo: NAVES o ROBOTS",
+    "naves": "NAVES",
+    "robots": "ROBOTS",
     "empezar": "EMPEZAR",
     "siguiente": "SIGUIENTE",
     "reiniciar": "JUGAR DE NUEVO",
     "otroStand": "OTRO STAND  ▶",
     "finTitulo": "¡MISIÓN CUMPLIDA!",
-    "finBajada": "Armaste un satélite, un cohete y una nave",
+    "finBajada": { "naves": "Armaste un satélite, un cohete y una nave", "robots": "Armaste un helicóptero, un rover y un humanoide" },
     "tiempoTitulo": "¡BUEN TRABAJO!",
     "tiempoBajada": "Se terminó el tiempo del taller",
     "girar": "Girá la pieza hasta que coincida",
@@ -39,7 +42,7 @@
   "creditos": [
     "ARSAT-1: basado en «ARSAT 3D v3» de 3DU Digital, CC BY 3.0. Modificado.",
     "Ariane 5: basado en «Ariane 5 model» de Yanis (notbadworks), CC BY 4.0. Modificado.",
-    "Orion: basada en NASA 3D Resources. La NASA no avala este producto.",
+    "Orion, Ingenuity, Perseverance y Robonaut 2: NASA 3D Resources. Modificados. La NASA no avala este producto.",
     "Luna, Marte, Júpiter y Vía Láctea: Solar System Scope, CC BY 4.0. Reducidas.",
     "Tierra: NASA Blue Marble.",
     "Programa: three.js, licencia MIT."
@@ -190,6 +193,7 @@
   "niveles": [
     {
       "id": "arsat1",
+      "serie": "naves",
       "titulo": "ARSAT-1",
       "bajada": "Satélite argentino de comunicaciones",
       "dato": "Se construyó en Bariloche y despegó el 16 de octubre de 2014. Con los paneles abiertos mide 16,4 metros.",
@@ -207,6 +211,7 @@
     },
     {
       "id": "ariane5",
+      "serie": "naves",
       "titulo": "ARIANE 5",
       "bajada": "El cohete que llevó al ARSAT-1",
       "dato": "Despegó de Kourou, en la Guayana Francesa, con dos satélites a bordo. Uno era el ARSAT-1.",
@@ -225,6 +230,7 @@
     },
     {
       "id": "orion",
+      "serie": "naves",
       "titulo": "NAVE ORION",
       "bajada": "La nave que volvió a llevar personas a la Luna",
       "dato": "En abril de 2026, en la misión Artemis II, cuatro astronautas dieron la vuelta a la Luna. En el mismo cohete viajó ATENEA, un pequeño satélite argentino.",
@@ -241,6 +247,68 @@
         { "id": "escudo", "tipo": "escudo", "nombre": "Escudo térmico", "modelo": "orion_escudo", "pos": [0, 0.0705, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, -50], "dato": "Protege a la cápsula del calor al volver a la Tierra." },
         { "id": "capsula", "tipo": "capsula", "nombre": "Cápsula", "modelo": "orion_capsula", "pos": [0, 0.1258, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 50], "requiere": ["escudo"], "dato": "Acá viajan cuatro astronautas. Es la única parte que vuelve a la Tierra." },
         { "id": "tapa", "tipo": "tapa", "nombre": "Tapa superior", "modelo": "orion_tapa", "pos": [0, 0.1592, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, -40], "requiere": ["capsula"], "dato": "Debajo están guardados los paracaídas del regreso." }
+      ]
+    },
+    {
+      "id": "ingenuity",
+      "serie": "robots",
+      "titulo": "INGENUITY",
+      "bajada": "El primer helicóptero que voló en otro planeta",
+      "dato": "Pesa 1,8 kilos. Iba a hacer cinco vuelos de prueba en Marte y terminó haciendo 72, entre 2021 y 2024.",
+      "toleranciaAngulo": 180,
+      "giro": 20,
+      "final": "volar",
+      "suelo": -0.124,
+      "base": "heli_cuerpo",
+      "piezas": [
+        { "id": "pata_1", "tipo": "pata", "nombre": "Pata", "modelo": "heli_pata", "pos": [0.0857, -0.0651, 0.0871], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "dato": "Son cuatro, livianas y flexibles, para amortiguar el aterrizaje." },
+        { "id": "pata_2", "tipo": "pata", "nombre": "Pata", "modelo": "heli_pata", "pos": [0.0871, -0.0651, -0.0857], "rot": [0, 90, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "dato": "Son cuatro, livianas y flexibles, para amortiguar el aterrizaje." },
+        { "id": "pata_3", "tipo": "pata", "nombre": "Pata", "modelo": "heli_pata", "pos": [-0.0857, -0.0651, -0.0871], "rot": [0, 180, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "dato": "Son cuatro, livianas y flexibles, para amortiguar el aterrizaje." },
+        { "id": "pata_4", "tipo": "pata", "nombre": "Pata", "modelo": "heli_pata", "pos": [-0.0871, -0.0651, 0.0857], "rot": [0, 270, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "dato": "Son cuatro, livianas y flexibles, para amortiguar el aterrizaje." },
+        { "id": "helice_2", "tipo": "helice_2", "nombre": "Hélice de abajo", "modelo": "heli_helice_2", "pos": [0, 0.0174, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "dato": "El aire de Marte es muy fino: las hélices tienen que girar unas 40 vueltas por segundo." },
+        { "id": "helice_1", "tipo": "helice_1", "nombre": "Hélice de arriba", "modelo": "heli_helice_1", "pos": [0, 0.0616, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "requiere": ["helice_2"], "dato": "Gira al revés que la otra. Así el helicóptero no da vueltas sobre sí mismo." },
+        { "id": "panel", "tipo": "panel", "nombre": "Panel solar", "modelo": "heli_panel", "pos": [0, 0.1047, 0], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 0], "requiere": ["helice_1"], "dato": "Carga la batería con la luz del Sol." }
+      ]
+    },
+    {
+      "id": "perseverance",
+      "serie": "robots",
+      "titulo": "PERSEVERANCE",
+      "bajada": "El rover que explora Marte desde 2021",
+      "dato": "Es del tamaño de un auto y pesa alrededor de una tonelada. Busca señales de vida muy antigua. Llevó a Ingenuity debajo de su panza.",
+      "toleranciaAngulo": 60,
+      "giro": 35,
+      "final": "rodar",
+      "suelo": -0.165,
+      "base": "rover_cuerpo",
+      "piezas": [
+        { "id": "ruedas_d", "tipo": "ruedas_d", "nombre": "Ruedas derechas", "modelo": "rover_ruedas_d", "pos": [-0.1438, -0.0711, 0.0228], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 20], "dato": "Tiene seis ruedas de aluminio. Puede pasar por encima de piedras grandes." },
+        { "id": "ruedas_i", "tipo": "ruedas_i", "nombre": "Ruedas izquierdas", "modelo": "rover_ruedas_i", "pos": [0.1438, -0.0711, 0.0228], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, -20], "dato": "Tiene seis ruedas de aluminio. Puede pasar por encima de piedras grandes." },
+        { "id": "brazo", "tipo": "brazo", "nombre": "Brazo robótico", "modelo": "rover_brazo", "pos": [0.0119, 0.0082, 0.1741], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 30], "dato": "Mide unos dos metros. En la punta lleva un taladro para sacar muestras de roca." },
+        { "id": "mastil", "tipo": "mastil", "nombre": "Mástil con cámaras", "modelo": "rover_mastil", "pos": [-0.0851, 0.08, 0.1177], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 40], "dato": "Es la cabeza del rover. Mira el paisaje y estudia rocas desde lejos con un láser." },
+        { "id": "energia", "tipo": "energia", "nombre": "Fuente de energía", "modelo": "rover_energia", "pos": [0, 0.0147, -0.1654], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, -30], "dato": "Usa el calor del plutonio para hacer electricidad. Así funciona de día, de noche y con polvo." },
+        { "id": "antena", "tipo": "antena", "nombre": "Antena", "modelo": "rover_antena", "pos": [0.0648, 0.0344, -0.0328], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, -30], "dato": "Con ella puede hablar directamente con la Tierra." }
+      ]
+    },
+    {
+      "id": "robonaut",
+      "serie": "robots",
+      "titulo": "ROBONAUT 2",
+      "bajada": "El primer robot humanoide que viajó al espacio",
+      "dato": "Llegó a la Estación Espacial en 2011 para probar cómo un robot podía ayudar a los astronautas. Volvió a la Tierra en 2018.",
+      "toleranciaAngulo": 35,
+      "giro": 0,
+      "final": "saludar",
+      "hombro": [0.085, 0.012, -0.02],
+      "base": "robonaut_torso",
+      "piezas": [
+        { "id": "cabeza", "tipo": "cabeza", "nombre": "Cabeza", "modelo": "robonaut_cabeza", "pos": [0, 0.21, 0.0081], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 60], "dato": "Detrás del visor hay cámaras: son sus ojos." },
+        { "id": "cadera", "tipo": "cadera", "nombre": "Cadera", "modelo": "robonaut_cadera", "pos": [-0.0002, 0.0237, -0.0016], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, -50], "dato": "Une el torso con las piernas." },
+        { "id": "brazo_d", "tipo": "brazo_d", "nombre": "Brazo derecho", "modelo": "robonaut_brazo_d", "pos": [-0.1373, 0.1337, 0.0303], "rot": [0, 0, 0], "eje": [1, 0, 0], "inicio": [0, 0, 70], "dato": "Sus manos pueden usar las mismas herramientas que los astronautas." },
+        { "id": "brazo_i", "tipo": "brazo_i", "nombre": "Brazo izquierdo", "modelo": "robonaut_brazo_i", "pos": [0.1372, 0.1337, 0.0304], "rot": [0, 0, 0], "eje": [1, 0, 0], "inicio": [0, 0, -70], "dato": "Sus manos pueden usar las mismas herramientas que los astronautas." },
+        { "id": "pierna_d", "tipo": "pierna_d", "nombre": "Pierna derecha", "modelo": "robonaut_pierna_d", "pos": [-0.0429, -0.1038, 0.0094], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 50], "requiere": ["cadera"], "dato": "No son para caminar: en vez de pies tiene pinzas para agarrarse de la estación." },
+        { "id": "pierna_i", "tipo": "pierna_i", "nombre": "Pierna izquierda", "modelo": "robonaut_pierna_i", "pos": [0.0424, -0.104, 0.0086], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, -50], "requiere": ["cadera"], "dato": "No son para caminar: en vez de pies tiene pinzas para agarrarse de la estación." },
+        { "id": "mochila", "tipo": "mochila", "nombre": "Mochila", "modelo": "robonaut_mochila", "pos": [-0.0005, 0.1248, -0.0498], "rot": [0, 0, 0], "eje": [0, 1, 0], "inicio": [0, 0, 45], "dato": "Guarda parte de su equipo electrónico." }
       ]
     }
   ]
