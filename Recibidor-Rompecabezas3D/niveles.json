@@ -30,9 +30,9 @@
   "tutorial": {
     "portada": "tutorial/tutorial-pinch.png",
     "pasos": [
-      { "imagen": "tutorial/paso-1-agarrar.svg", "titulo": "Agarrá", "texto": "Juntá pulgar e índice sobre la pieza" },
-      { "imagen": "tutorial/paso-2-llevar.svg", "titulo": "Llevá", "texto": "Acercala a la silueta que brilla" },
-      { "imagen": "tutorial/paso-3-soltar.svg", "titulo": "Soltá", "texto": "Abrí los dedos: encaja sola" }
+      { "imagen": "tutorial/paso-1-agarrar.png", "titulo": "Agarrá", "texto": "Juntá pulgar e índice sobre la pieza" },
+      { "imagen": "tutorial/paso-2-llevar.png", "titulo": "Llevá", "texto": "Acercala a la silueta que brilla" },
+      { "imagen": "tutorial/paso-3-soltar.png", "titulo": "Soltá", "texto": "Abrí los dedos: encaja sola" }
     ]
   },
   "niveles": [
