@@ -2,18 +2,19 @@
 <html lang="es">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Astillero espacial · Recibidor Domo XR</title>
+<title>Recibidor espacial · Domo XR</title>
 <style>
   body{margin:0;overflow:hidden;background:#050a1c;color:#fff;font:16px/1.4 "Segoe UI",Roboto,sans-serif}
   canvas{display:block;touch-action:none}
   #barra{position:fixed;left:0;right:0;bottom:0;padding:16px;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;pointer-events:none}
   #barra>*{pointer-events:auto}
   button{font:600 16px inherit;font-family:inherit;padding:12px 18px;border-radius:12px;border:1px solid #5ab4ff;background:#0e1d48;color:#fff;cursor:pointer}
-  button.p{background:#b6ff3c;color:#0a1533;border-color:#b6ff3c} button[hidden]{display:none}
+  button.p{background:#b6ff3c;color:#0a1533;border-color:#b6ff3c} button[hidden]{display:none} button.on{border-color:#b6ff3c;color:#b6ff3c}
+  #stands{display:flex;gap:6px}
   #creditos{position:fixed;top:10px;right:14px;color:#8fa3cf;font-size:12px;text-align:right} #creditos a{color:inherit}
   #nota{color:#b9c9ee;font-size:14px;max-width:46ch}
 </style>
-  <script type="module" crossorigin src="./assets/index-DYlpWWro.js"></script>
+  <script type="module" crossorigin src="./assets/index-Bj-nXicd.js"></script>
 </head>
 <body>
 <div id="creditos">Prototipo · contenidos sujetos a validación<br>
@@ -23,8 +24,9 @@ Cápsula Orion: basada en <a href="https://github.com/nasa/NASA-3D-Resources">NA
 <div id="barra">
   <button id="ar" class="p" hidden>Entrar en realidad mixta</button>
   <button id="vr" hidden>Entrar en VR</button>
+  <span id="stands"></span>
   <button id="demo">Ver demo automática</button>
-  <span id="nota">En la PC: arrastrá las piezas con el mouse. Arrastrá el fondo para mirar alrededor.</span>
+  <span id="nota">En la PC: elegí un stand y usá el mouse como mano. Arrastrá el fondo para mirar alrededor.</span>
 </div>
 </body>
 </html>

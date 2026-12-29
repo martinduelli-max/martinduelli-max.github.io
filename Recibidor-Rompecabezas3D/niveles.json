@@ -16,6 +16,7 @@
     "empezar": "EMPEZAR",
     "siguiente": "SIGUIENTE",
     "reiniciar": "JUGAR DE NUEVO",
+    "otroStand": "OTRO STAND  ▶",
     "finTitulo": "¡MISIÓN CUMPLIDA!",
     "finBajada": "Armaste un satélite, un cohete y una nave",
     "tiempoTitulo": "¡BUEN TRABAJO!",
@@ -34,6 +35,157 @@
       { "imagen": "tutorial/paso-2-llevar.png", "titulo": "Llevá", "texto": "Acercala a la silueta que brilla" },
       { "imagen": "tutorial/paso-3-soltar.png", "titulo": "Soltá", "texto": "Abrí los dedos: encaja sola" }
     ]
+  },
+  "creditos": [
+    "ARSAT-1: basado en «ARSAT 3D v3» de 3DU Digital, CC BY 3.0. Modificado.",
+    "Ariane 5: basado en «Ariane 5 model» de Yanis (notbadworks), CC BY 4.0. Modificado.",
+    "Orion: basada en NASA 3D Resources. La NASA no avala este producto.",
+    "Luna, Marte, Júpiter y Vía Láctea: Solar System Scope, CC BY 4.0. Reducidas.",
+    "Tierra: NASA Blue Marble.",
+    "Programa: three.js, licencia MIT."
+  ],
+  "stands": {
+    "peso": {
+      "nombre": "Tu peso",
+      "titulo": "TU PESO EN OTROS MUNDOS",
+      "bajada": "La misma pelota cae distinto en cada mundo",
+      "pesoInicial": 50,
+      "dato": "Tu cuerpo es siempre el mismo. Lo que cambia es la fuerza con que te atrae cada mundo: por eso cambia lo que marca la balanza.",
+      "textos": {
+        "agarrar": "Agarrá la pelota",
+        "llevar": "Llevala arriba de un mundo",
+        "soltar": "¡Soltala!",
+        "masAlto": "Soltala desde más arriba",
+        "arribaDeUnMundo": "Soltala arriba de un mundo",
+        "carrera": "¿Cuál llega primero? Tocá SOLTAR TODAS",
+        "soltarTodas": "SOLTAR TODAS",
+        "otra": "OTRA CARRERA",
+        "cayendo": "¡Mirá cuál llega primero!",
+        "completo": "¡Ganó Júpiter! Tiene la gravedad más fuerte",
+        "tuPeso": "TU PESO EN LA TIERRA",
+        "sinProbar": "Probá la pelota"
+      },
+      "tutorial": [
+        {
+          "imagen": "tutorial/paso-1-agarrar.png",
+          "titulo": "Agarrá",
+          "texto": "Juntá pulgar e índice sobre la pelota"
+        },
+        {
+          "imagen": "tutorial/paso-2-llevar.png",
+          "titulo": "Llevá",
+          "texto": "Ponela bien arriba de un mundo"
+        },
+        {
+          "imagen": "tutorial/paso-3-soltar.png",
+          "titulo": "Soltá",
+          "texto": "Abrí los dedos y mirá cómo cae"
+        }
+      ],
+      "mundos": [
+        {
+          "nombre": "Luna",
+          "g": 1.62,
+          "textura": "luna",
+          "dato": "Todo pesa unas seis veces menos que en la Tierra. Por eso los astronautas avanzaban a los saltitos."
+        },
+        {
+          "nombre": "Marte",
+          "g": 3.71,
+          "textura": "marte",
+          "dato": "Pesás poco más de un tercio que en la Tierra. Un salto te llevaría casi tres veces más alto."
+        },
+        {
+          "nombre": "Tierra",
+          "g": 9.81,
+          "textura": "tierra",
+          "dato": "Es la gravedad a la que está acostumbrado tu cuerpo."
+        },
+        {
+          "nombre": "Júpiter",
+          "g": 24.79,
+          "textura": "jupiter",
+          "dato": "Pesás dos veces y media más. No tiene suelo firme: es la gravedad en lo alto de sus nubes."
+        }
+      ]
+    },
+    "orbita": {
+      "nombre": "En órbita",
+      "titulo": "PONÉ UN SATÉLITE EN ÓRBITA",
+      "bajada": "Estirá, soltá y dejá que la gravedad haga el resto",
+      "textos": {
+        "agarrar": "Agarrá la nave y estirala hacia la izquierda",
+        "estirar": "Estirá hacia atrás, como una gomera",
+        "volando": "¡Allá va!",
+        "ahora": "¡Ahora! Soltala",
+        "masFuerza": "Estirá más",
+        "menosFuerza": "Estirá menos",
+        "alCostado": "Apuntá hacia el costado",
+        "otroLado": "Lanzala hacia el otro lado",
+        "buscaAnillo": "Seguí el anillo verde",
+        "cayo": "Se cayó: le faltó velocidad de costado",
+        "lejos": "Se alejó demasiado. Estirá un poco menos",
+        "escapo": "¡Se escapó! Estirá menos",
+        "noEscapo": "Sigue atrapada. Estirá más",
+        "noAnillo": "Está en órbita, pero no sigue a la Argentina",
+        "comoTitulo": "¿Cómo funciona?",
+        "como": "Un satélite está cayendo todo el tiempo. Va tan rápido de costado que nunca llega al suelo.",
+        "finTitulo": "¡MISIÓN CUMPLIDA!",
+        "finBajada": "Ya sabés lo que hace falta para llegar al espacio"
+      },
+      "tutorial": [
+        {
+          "imagen": "tutorial/paso-1-agarrar.png",
+          "titulo": "Agarrá",
+          "texto": "Juntá pulgar e índice sobre la nave"
+        },
+        {
+          "imagen": "tutorial/paso-2-llevar.png",
+          "titulo": "Estirá",
+          "texto": "Tirá hacia atrás, como una gomera"
+        },
+        {
+          "imagen": "tutorial/paso-3-soltar.png",
+          "titulo": "Soltá",
+          "texto": "Cuando el camino se ponga verde"
+        }
+      ],
+      "misiones": [
+        {
+          "id": "saocom",
+          "titulo": "DAR LA VUELTA",
+          "bajada": "Que el SAOCOM gire sin caerse",
+          "nave": "saocom",
+          "meta": "orbita",
+          "kmsCircular": 7.5,
+          "tironDemo": 0.13,
+          "logro": "¡Está en órbita!",
+          "dato": "Los SAOCOM son satélites argentinos con radar. Pasan a unos 620 km de altura y miden la humedad del suelo, aun de noche o con nubes."
+        },
+        {
+          "id": "arsat",
+          "titulo": "QUIETO SOBRE ARGENTINA",
+          "bajada": "Poné al ARSAT-1 en el anillo verde",
+          "nave": "arsat",
+          "meta": "anillo",
+          "kmsCircular": 3.07,
+          "tironDemo": 0.14,
+          "logro": "¡Gira junto con la Tierra!",
+          "dato": "A unos 36.000 km, el ARSAT-1 tarda lo mismo que la Tierra en dar una vuelta. Desde el suelo parece quieto: la antena de tu casa no tiene que moverse."
+        },
+        {
+          "id": "orion",
+          "titulo": "RUMBO A LA LUNA",
+          "bajada": "Dale a Orion velocidad para alejarse",
+          "nave": "orion",
+          "meta": "escapa",
+          "kmsCircular": 7.7,
+          "tironDemo": 0.22,
+          "logro": "¡Orion se aleja de la Tierra!",
+          "dato": "Para irse lejos hace falta mucha velocidad: unos 11 km por segundo. A esa velocidad, irías de Paraná a Santa Fe en menos de tres segundos."
+        }
+      ]
+    }
   },
   "niveles": [
     {

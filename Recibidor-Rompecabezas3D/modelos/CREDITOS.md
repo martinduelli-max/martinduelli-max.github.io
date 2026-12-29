@@ -17,4 +17,4 @@ El módulo de servicio de Orion, sus alas y la tapa, y las alas y el motor del A
 | `arsat-3dudigital`, `ariane5`, `orion-nasa` | Fuente de los archivos de arriba |
 | `arsat1-invap` | [Kitcard ARSAT-1](https://www.printables.com/model/1040713-kitcard-arsat-1) de INVAP, licencia GPL v3. Solo como referencia de forma: es una plancha para imprimir y encastrar. No se copió su geometría; si se usa, el resultado debe compartirse con la misma licencia |
 
-Los propulsores muestran los logos de ESA y CNES, que vienen en el modelo: validar su uso antes de una versión oficial.
+Los logos de ESA y CNES que traían los propulsores se taparon (`herramientas/quitar-logos.py`): usarlos exige permiso.
